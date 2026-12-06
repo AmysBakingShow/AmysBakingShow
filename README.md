@@ -1,4 +1,3 @@
-![](https://www.instagram.com/p/DMu8IATySo2/.jpg)
 <p align="center">
   <img src="https://qph.cf2.quoracdn.net/main-qimg-1ff13c43a01902518e60b6b069a7e6fc" width="1000" alt="Strawberries">
 
