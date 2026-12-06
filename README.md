@@ -1,3 +1,4 @@
+![](https://www.instagram.com/p/DMu8IATySo2/.jpg)
 <p align="center">
   <img src="https://qph.cf2.quoracdn.net/main-qimg-1ff13c43a01902518e60b6b069a7e6fc" width="1000" alt="Strawberries">
 
@@ -111,4 +112,3 @@ And thats All! Thank You For Reading! Make Sure to Sign My Ata and Check Out My 
   <img src="https://media.tenor.com/xd9jqhQBJwAAAAAi/strawberry-shortcake-gif.gif" width="1000" alt="Strawberry Shortcake">
 </p>
 
-![](https://www.pinterest.com/pin/660269995415957101/?fbclid=IwVERDUAWCuFdleHRuA2FlbQIxMABwZG9mBXNydGMGYXBwX2lkDDM1MDY4NTUzMTcyOAABH1gzGE0tF_WGlJaRSbE5DKqJuf2AVbA4jwUkQBLmilzjef9TQqkMp1tnQaV-_aem_9CbAL3p7sug6CE-rTUijCA.jpg)
